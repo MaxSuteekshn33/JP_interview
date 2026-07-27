@@ -28,9 +28,9 @@ export default function AWMPage() {
         description="Newton, the AWM Independent Risk system, and the quantitative methods behind daily market and counterparty risk."
       />
 
-      <div className="mb-8 rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
-        <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-400 mb-2">2.1 Team Context</p>
-        <p className="text-sm text-slate-600 leading-relaxed">{awmIntro}</p>
+      <div className="mb-8 rounded-2xl border border-[#e0cd9e] bg-[#FBF3DE] p-5 sm:p-6">
+        <p className="text-[11px] font-semibold uppercase tracking-wide text-[#8a7a5c] mb-2">2.1 Team Context</p>
+        <p className="text-base text-[#5c4b32] leading-relaxed">{awmIntro}</p>
       </div>
 
       <GroupHeading>2.2–2.7 Risk Types</GroupHeading>
@@ -57,9 +57,9 @@ export default function AWMPage() {
       <GroupHeading>2.10 Products (Know the Basics)</GroupHeading>
       <div className="grid sm:grid-cols-2 gap-3">
         {awmProducts.map((t) => (
-          <div key={t.id} className="rounded-xl border border-slate-200 bg-white p-4">
-            <p className="text-sm font-semibold text-[#0a1f3d]">{t.title}</p>
-            <p className="mt-1 text-xs text-slate-500 leading-relaxed">{t.concept}</p>
+          <div key={t.id} className="rounded-xl border border-[#e0cd9e] bg-[#FBF3DE] p-4">
+            <p className="text-base font-semibold text-[#0a1f3d]">{t.title}</p>
+            <p className="mt-1 text-sm text-[#6b5a3f] leading-relaxed">{t.concept}</p>
           </div>
         ))}
       </div>
@@ -67,22 +67,22 @@ export default function AWMPage() {
       <GroupHeading>2.11 Systems</GroupHeading>
       <div className="grid sm:grid-cols-2 gap-3">
         {awmSystems.map((t) => (
-          <div key={t.id} className="rounded-xl border border-slate-200 bg-white p-4">
-            <p className="text-sm font-semibold text-[#0a1f3d]">{t.title}</p>
-            <p className="mt-1 text-xs text-slate-500 leading-relaxed">{t.concept}</p>
+          <div key={t.id} className="rounded-xl border border-[#e0cd9e] bg-[#FBF3DE] p-4">
+            <p className="text-base font-semibold text-[#0a1f3d]">{t.title}</p>
+            <p className="mt-1 text-sm text-[#6b5a3f] leading-relaxed">{t.concept}</p>
           </div>
         ))}
       </div>
 
       <GroupHeading>2.12 Daily Work: 9 AM–6 PM</GroupHeading>
-      <div className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
+      <div className="rounded-2xl border border-[#e0cd9e] bg-[#FBF3DE] p-5 sm:p-6">
         <ol className="space-y-4">
           {awmDailyWork.map((d, i) => (
             <li key={i} className="flex gap-4">
-              <span className="shrink-0 w-24 text-xs font-mono font-semibold text-amber-600 pt-0.5">{d.time}</span>
+              <span className="shrink-0 w-24 text-sm font-mono font-semibold text-amber-600 pt-0.5">{d.time}</span>
               <div>
-                <p className="text-sm font-semibold text-slate-800">{d.label}</p>
-                <p className="text-sm text-slate-500 leading-relaxed mt-0.5">{d.detail}</p>
+                <p className="text-base font-semibold text-[#3a2e1f]">{d.label}</p>
+                <p className="text-base text-[#6b5a3f] leading-relaxed mt-0.5">{d.detail}</p>
               </div>
             </li>
           ))}

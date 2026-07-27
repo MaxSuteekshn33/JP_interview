@@ -15,13 +15,13 @@ export default function BehaviouralPage() {
         description="STAR-structured guidance for motivation, failure, teamwork, and fit — each anchored to a specific resume item where relevant."
       />
 
-      <div className="mb-8 rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
-        <h2 className="text-sm font-serif font-semibold text-[#0a1f3d] mb-3">6.5 STAR Framework Reminder</h2>
+      <div className="mb-8 rounded-2xl border border-[#e0cd9e] bg-[#FBF3DE] p-5 sm:p-6">
+        <h2 className="text-base font-serif font-semibold text-[#0a1f3d] mb-3">6.5 STAR Framework Reminder</h2>
         <div className="grid sm:grid-cols-4 gap-3">
           {Object.entries(starFramework).map(([k, v]) => (
-            <div key={k} className="rounded-xl bg-slate-50 border border-slate-200 p-3">
-              <p className="text-xs font-bold uppercase tracking-wide text-amber-600 mb-1">{k}</p>
-              <p className="text-xs text-slate-600 leading-relaxed">{v}</p>
+            <div key={k} className="rounded-xl bg-[#F6EAC9] border border-[#e0cd9e] p-3">
+              <p className="text-sm font-bold uppercase tracking-wide text-amber-600 mb-1">{k}</p>
+              <p className="text-sm text-[#5c4b32] leading-relaxed">{v}</p>
             </div>
           ))}
         </div>

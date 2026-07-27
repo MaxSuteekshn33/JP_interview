@@ -46,7 +46,7 @@ export default function Home() {
   return (
     <div>
       <header className="mb-8">
-        <p className="text-xs font-semibold tracking-[0.2em] text-amber-600 uppercase mb-2">
+        <p className="text-sm font-semibold tracking-[0.2em] text-amber-600 uppercase mb-2">
           Prep Dashboard
         </p>
         <h1 className="text-3xl sm:text-4xl font-serif font-semibold text-[#0a1f3d] leading-tight">
@@ -54,26 +54,26 @@ export default function Home() {
           <br />
           Summer Internship 2027
         </h1>
-        <p className="mt-3 text-slate-500 max-w-2xl text-sm sm:text-base">
+        <p className="mt-3 text-[#5c4b32] max-w-2xl text-lg">
           CIB Research &amp; Analytics — Banking (Mumbai) and Global Risk &amp; Compliance Program, AWM
           Risk Analytics (India). Nine modules, built directly from both job descriptions and your resume.
         </p>
       </header>
 
-      <div className="mb-10 rounded-2xl border border-slate-200 bg-white p-6">
+      <div className="mb-10 rounded-2xl border border-[#e0cd9e] bg-[#FBF3DE] p-6">
         <div className="flex items-center justify-between mb-2">
-          <p className="text-sm font-medium text-slate-600">Overall review progress</p>
-          <p className="text-sm font-semibold text-[#0a1f3d]">
+          <p className="text-base font-medium text-[#5c4b32]">Overall review progress</p>
+          <p className="text-base font-semibold text-[#0a1f3d]">
             {totalDone} / {totalItems} items reviewed
           </p>
         </div>
-        <div className="h-2.5 w-full rounded-full bg-slate-100 overflow-hidden">
+        <div className="h-2.5 w-full rounded-full bg-[#EFE0BC] overflow-hidden">
           <div
             className="h-full rounded-full bg-gradient-to-r from-amber-400 to-amber-600 transition-all"
             style={{ width: `${overallPct}%` }}
           />
         </div>
-        <p className="mt-2 text-xs text-slate-400">
+        <p className="mt-2 text-sm text-[#8a7a5c]">
           Tick items off as you drill through the CIB, AWM, Fundamentals, Technical, and Behavioural
           modules — progress is saved locally in this browser.
         </p>
@@ -90,7 +90,7 @@ export default function Home() {
               <Link
                 key={m.slug}
                 href={`/${m.slug}`}
-                className="group rounded-2xl border border-slate-200 bg-white p-5 hover:border-amber-300 hover:shadow-sm transition-all"
+                className="group rounded-2xl border border-[#e0cd9e] bg-[#FBF3DE] p-5 hover:border-amber-300 hover:shadow-sm transition-all"
               >
                 <div className="flex items-start justify-between">
                   <div className="flex items-center gap-3">
@@ -101,7 +101,7 @@ export default function Home() {
                       <p className="text-[10px] font-semibold tracking-wide text-amber-600 uppercase">
                         Part {m.number.replace(/^0/, "")}
                       </p>
-                      <h3 className="text-sm font-semibold text-[#0a1f3d]">{m.short}</h3>
+                      <h3 className="text-base font-semibold text-[#0a1f3d]">{m.short}</h3>
                     </div>
                   </div>
                   <ArrowRight
@@ -109,9 +109,9 @@ export default function Home() {
                     className="text-slate-300 group-hover:text-amber-500 group-hover:translate-x-0.5 transition-all mt-1"
                   />
                 </div>
-                <p className="mt-3 text-xs text-slate-500 leading-relaxed">{m.description}</p>
+                <p className="mt-3 text-sm text-[#6b5a3f] leading-relaxed">{m.description}</p>
                 {pct !== null && (
-                  <div className="mt-3 h-1.5 w-full rounded-full bg-slate-100 overflow-hidden">
+                  <div className="mt-3 h-1.5 w-full rounded-full bg-[#EFE0BC] overflow-hidden">
                     <div
                       className="h-full rounded-full bg-amber-500"
                       style={{ width: `${pct}%` }}

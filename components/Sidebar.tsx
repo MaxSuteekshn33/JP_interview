@@ -56,7 +56,7 @@ export default function Sidebar() {
               CIB &amp; AWM 2027
             </h1>
           </div>
-          <button onClick={() => setOpen(false)} className="lg:hidden text-slate-400">
+          <button onClick={() => setOpen(false)} className="lg:hidden text-[#c9b892]">
             <X size={20} />
           </button>
         </div>
@@ -71,16 +71,16 @@ export default function Sidebar() {
                 key={m.slug || "home"}
                 href={href}
                 onClick={() => setOpen(false)}
-                className={`group flex items-start gap-3 rounded-lg px-3 py-2.5 mb-1 text-sm transition-colors ${
+                className={`group flex items-start gap-3 rounded-lg px-3 py-2.5 mb-1 text-base transition-colors ${
                   active
-                    ? "bg-white/10 text-white"
-                    : "text-slate-300 hover:bg-white/5 hover:text-white"
+                    ? "bg-[#FBF3DE]/10 text-white"
+                    : "text-slate-300 hover:bg-[#FBF3DE]/5 hover:text-white"
                 }`}
               >
-                <Icon size={17} className={`mt-0.5 shrink-0 ${active ? "text-amber-400" : "text-slate-500 group-hover:text-amber-400"}`} />
+                <Icon size={17} className={`mt-0.5 shrink-0 ${active ? "text-amber-400" : "text-[#a89872] group-hover:text-amber-400"}`} />
                 <span>
                   <span className="block font-medium leading-tight">{m.short}</span>
-                  <span className="block text-[11px] text-slate-400 leading-tight mt-0.5">
+                  <span className="block text-[11px] text-[#a89872] leading-tight mt-0.5">
                     {m.number !== "00" ? `Part ${m.number.replace(/^0/, "")}` : "Overview"}
                   </span>
                 </span>
@@ -89,7 +89,7 @@ export default function Sidebar() {
           })}
         </nav>
 
-        <div className="px-5 py-4 border-t border-white/10 text-[11px] text-slate-500 leading-relaxed">
+        <div className="px-5 py-4 border-t border-white/10 text-[11px] text-[#a89872] leading-relaxed">
           Suteekshn Mahajan · MBA-IB, IIFT Kolkata
           <br />
           Prep for 2027 Summer Internship

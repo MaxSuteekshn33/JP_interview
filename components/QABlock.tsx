@@ -24,7 +24,7 @@ export default function QABlock({
   return (
     <div
       className={`rounded-xl border transition-colors ${
-        done ? "border-emerald-300 bg-emerald-50/40" : "border-slate-200 bg-white"
+        done ? "border-emerald-300 bg-emerald-50/40" : "border-[#e0cd9e] bg-[#FBF3DE]"
       }`}
     >
       <div className="flex items-start gap-3 p-4">
@@ -32,7 +32,7 @@ export default function QABlock({
           onClick={() => toggle(id)}
           aria-label="Mark reviewed"
           className={`mt-0.5 shrink-0 flex h-5 w-5 items-center justify-center rounded-full border transition-colors ${
-            done ? "bg-emerald-500 border-emerald-500 text-white" : "border-slate-300 text-transparent hover:border-emerald-400"
+            done ? "bg-emerald-500 border-emerald-500 text-white" : "border-[#d6c393] text-transparent hover:border-emerald-400"
           }`}
         >
           <Check size={12} strokeWidth={3} />
@@ -42,10 +42,10 @@ export default function QABlock({
           onClick={() => answer && setOpen((o) => !o)}
           className="flex-1 text-left flex items-start justify-between gap-3"
         >
-          <span className="text-sm font-medium text-slate-800 leading-snug">
+          <span className="text-lg font-medium text-[#3a2e1f] leading-snug">
             {question}
             {badge && (
-              <span className="ml-2 inline-block align-middle rounded-full bg-slate-100 px-2 py-0.5 text-[10px] font-semibold text-slate-500 uppercase tracking-wide">
+              <span className="ml-2 inline-block align-middle rounded-full bg-[#EFE0BC] px-2 py-0.5 text-[10px] font-semibold text-[#6b5a3f] uppercase tracking-wide">
                 {badge}
               </span>
             )}
@@ -53,14 +53,14 @@ export default function QABlock({
           {answer && (
             <ChevronDown
               size={16}
-              className={`mt-0.5 shrink-0 text-slate-400 transition-transform ${open ? "rotate-180" : ""}`}
+              className={`mt-0.5 shrink-0 text-[#8a7a5c] transition-transform ${open ? "rotate-180" : ""}`}
             />
           )}
         </button>
       </div>
       {answer && open && (
         <div className="px-4 pb-4 pl-12 -mt-1">
-          <p className="text-sm text-slate-600 leading-relaxed border-l-2 border-amber-300 pl-4">
+          <p className="text-lg text-[#4a3b25] leading-relaxed border-l-2 border-amber-300 pl-4">
             {answer}
           </p>
         </div>

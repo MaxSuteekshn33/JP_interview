@@ -14,11 +14,11 @@ export default function CIBPage() {
         description="What the Centralized Research Group (Banking) team actually does, and the full toolkit behind every pitch book."
       />
 
-      <div className="mb-8 rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
-        <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-400 mb-2">1.1 What This Team Actually Does</p>
+      <div className="mb-8 rounded-2xl border border-[#e0cd9e] bg-[#FBF3DE] p-5 sm:p-6">
+        <p className="text-[11px] font-semibold uppercase tracking-wide text-[#8a7a5c] mb-2">1.1 What This Team Actually Does</p>
         <div className="space-y-3">
           {cibIntro.split("\n\n").map((p, i) => (
-            <p key={i} className="text-sm text-slate-600 leading-relaxed whitespace-pre-line">
+            <p key={i} className="text-base text-[#5c4b32] leading-relaxed whitespace-pre-line">
               {p}
             </p>
           ))}

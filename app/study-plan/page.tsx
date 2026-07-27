@@ -15,19 +15,19 @@ export default function StudyPlanPage() {
 
       <div className="space-y-4">
         {studyPlan.map((d, i) => (
-          <div key={i} className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 flex gap-4">
+          <div key={i} className="rounded-2xl border border-[#e0cd9e] bg-[#FBF3DE] p-5 sm:p-6 flex gap-4">
             <div className="shrink-0 flex flex-col items-center">
               <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[#0a1f3d] text-amber-400">
                 <CalendarDays size={17} />
               </div>
-              {i < studyPlan.length - 1 && <div className="w-px flex-1 bg-slate-200 mt-2" />}
+              {i < studyPlan.length - 1 && <div className="w-px flex-1 bg-[#E6D3A3] mt-2" />}
             </div>
             <div className="pb-2">
-              <p className="text-xs font-semibold uppercase tracking-wide text-amber-600">{d.day}</p>
+              <p className="text-sm font-semibold uppercase tracking-wide text-amber-600">{d.day}</p>
               <h2 className="text-base font-serif font-semibold text-[#0a1f3d] mt-0.5">{d.focus}</h2>
               <ul className="mt-2 space-y-1">
                 {d.tasks.map((t, j) => (
-                  <li key={j} className="text-sm text-slate-600 leading-relaxed">· {t}</li>
+                  <li key={j} className="text-base text-[#5c4b32] leading-relaxed">· {t}</li>
                 ))}
               </ul>
             </div>
@@ -36,12 +36,12 @@ export default function StudyPlanPage() {
       </div>
 
       <h2 className="text-lg font-serif font-semibold text-[#0a1f3d] mt-10 mb-4">Appendix B: Quick-Reference Glossary</h2>
-      <div className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
+      <div className="rounded-2xl border border-[#e0cd9e] bg-[#FBF3DE] p-5 sm:p-6">
         <dl className="grid sm:grid-cols-2 gap-x-8 gap-y-3">
           {glossary.map((g, i) => (
             <div key={i} className="flex gap-2">
-              <dt className="text-sm font-semibold text-[#0a1f3d] shrink-0">{g.term}:</dt>
-              <dd className="text-sm text-slate-600">{g.definition}</dd>
+              <dt className="text-base font-semibold text-[#0a1f3d] shrink-0">{g.term}:</dt>
+              <dd className="text-base text-[#5c4b32]">{g.definition}</dd>
             </div>
           ))}
         </dl>

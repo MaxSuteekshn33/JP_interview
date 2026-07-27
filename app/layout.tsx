@@ -36,7 +36,7 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} ${fraunces.variable} h-full antialiased`}
     >
-      <body className="min-h-full bg-slate-50">
+      <body className="min-h-full bg-[#F6EAC9]">
         <ProgressProvider>
           <div className="flex min-h-screen">
             <Sidebar />

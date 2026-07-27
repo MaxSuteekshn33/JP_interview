@@ -21,9 +21,9 @@ function FormattedText({ text }: { text: string }) {
                   const clean = l.replace(/^•\s*/, "");
                   const [bold, ...rest] = clean.split(" — ");
                   return (
-                    <li key={j} className="text-sm text-slate-600 leading-relaxed pl-4 relative">
+                    <li key={j} className="text-lg text-[#4a3b25] leading-relaxed pl-4 relative">
                       <span className="absolute left-0 top-2 h-1 w-1 rounded-full bg-amber-500" />
-                      <span className="font-semibold text-slate-800">{bold}</span>
+                      <span className="font-semibold text-[#3a2e1f]">{bold}</span>
                       {rest.length > 0 && <span> — {rest.join(" — ")}</span>}
                     </li>
                   );
@@ -32,7 +32,7 @@ function FormattedText({ text }: { text: string }) {
           );
         }
         return (
-          <p key={i} className="text-sm text-slate-600 leading-relaxed">
+          <p key={i} className="text-lg text-[#4a3b25] leading-relaxed">
             {block}
           </p>
         );
@@ -49,12 +49,12 @@ export default function TopicSection({ topic }: { topic: Topic }) {
     <section
       id={topic.id}
       className={`scroll-mt-20 rounded-2xl border p-5 sm:p-6 ${
-        done ? "border-emerald-300 bg-emerald-50/30" : "border-slate-200 bg-white"
+        done ? "border-emerald-300 bg-emerald-50/30" : "border-[#e0cd9e] bg-[#FBF3DE]"
       }`}
     >
       <div className="flex items-start justify-between gap-4 mb-3">
         <div className="flex items-baseline gap-2">
-          <span className="text-xs font-mono text-amber-600 font-semibold">{topic.number}</span>
+          <span className="text-sm font-mono text-amber-600 font-semibold">{topic.number}</span>
           <h2 className="text-lg font-serif font-semibold text-[#0a1f3d]">{topic.title}</h2>
         </div>
         <button
@@ -62,7 +62,7 @@ export default function TopicSection({ topic }: { topic: Topic }) {
           className={`shrink-0 flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-medium transition-colors ${
             done
               ? "bg-emerald-500 border-emerald-500 text-white"
-              : "border-slate-300 text-slate-500 hover:border-emerald-400"
+              : "border-[#d6c393] text-[#6b5a3f] hover:border-emerald-400"
           }`}
         >
           <Check size={11} strokeWidth={3} />
@@ -75,7 +75,7 @@ export default function TopicSection({ topic }: { topic: Topic }) {
       {topic.bridge && (
         <div className="mt-4 flex gap-3 rounded-xl bg-amber-50 border border-amber-200 p-4">
           <Lightbulb size={16} className="shrink-0 mt-0.5 text-amber-600" />
-          <p className="text-sm text-amber-900 leading-relaxed">
+          <p className="text-lg text-amber-900 leading-relaxed">
             <span className="font-semibold">Bridge to your background: </span>
             {topic.bridge}
           </p>
@@ -86,12 +86,12 @@ export default function TopicSection({ topic }: { topic: Topic }) {
         <div className="mt-4 grid sm:grid-cols-2 gap-4">
           {topic.interviewQuestions && (
             <div>
-              <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-400 mb-1.5">
+              <p className="text-[11px] font-semibold uppercase tracking-wide text-[#8a7a5c] mb-1.5">
                 Expected questions
               </p>
               <ul className="space-y-1">
                 {topic.interviewQuestions.map((q, i) => (
-                  <li key={i} className="text-sm text-slate-600 leading-snug">
+                  <li key={i} className="text-lg text-[#4a3b25] leading-snug">
                     · {q}
                   </li>
                 ))}
@@ -100,12 +100,12 @@ export default function TopicSection({ topic }: { topic: Topic }) {
           )}
           {topic.advancedQuestions && (
             <div>
-              <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-400 mb-1.5">
+              <p className="text-[11px] font-semibold uppercase tracking-wide text-[#8a7a5c] mb-1.5">
                 Advanced follow-ups
               </p>
               <ul className="space-y-1">
                 {topic.advancedQuestions.map((q, i) => (
-                  <li key={i} className="text-sm text-slate-600 leading-snug">
+                  <li key={i} className="text-lg text-[#4a3b25] leading-snug">
                     · {q}
                   </li>
                 ))}
@@ -116,9 +116,9 @@ export default function TopicSection({ topic }: { topic: Topic }) {
       )}
 
       {topic.sampleAnswer && (
-        <div className="mt-4 rounded-xl bg-slate-50 border border-slate-200 p-4">
-          <p className="text-xs font-semibold text-slate-500 mb-1">Q: {topic.sampleAnswer.q}</p>
-          <p className="text-sm text-slate-700 leading-relaxed italic">&ldquo;{topic.sampleAnswer.a}&rdquo;</p>
+        <div className="mt-4 rounded-xl bg-[#F6EAC9] border border-[#e0cd9e] p-4">
+          <p className="text-base font-semibold text-[#5c4b32] mb-1">Q: {topic.sampleAnswer.q}</p>
+          <p className="text-lg text-[#4a3b25] leading-relaxed italic">&ldquo;{topic.sampleAnswer.a}&rdquo;</p>
         </div>
       )}
     </section>
